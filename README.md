@@ -18,6 +18,13 @@
 
 ---
 
+> 📢 **We need your help!**  
+> Having Korean input issues on Linux? Can't type Hangul in a specific app?  
+> **Please [open an Issue](../../issues/new)!** Every report helps improve the Linux Korean input ecosystem.  
+> No format required — just describe your problem, environment, and app. We'll take it from there.
+
+---
+
 ## 🎯 Overview
 
 Korean input on Linux varies depending on the display server, toolkit, and application type.  
